@@ -1,6 +1,6 @@
 import { Component } from 'react'
 
-class LifecycleLogger extends Component {
+class LifecycleLoggerClass extends Component {
   constructor(props) {
     super(props)
     console.log('Component init...')
@@ -42,4 +42,4 @@ class LifecycleLogger extends Component {
   }
 }
 
-export default LifecycleLogger
+export default LifecycleLoggerClass

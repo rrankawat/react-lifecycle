@@ -1,6 +1,6 @@
 import { useState } from 'react'
 
-import LifecycleLogger from './components/LifecycleLogger'
+import LifecycleLoggerFun from './components/LifecycleLoggerFun'
 
 const App = () => {
   const [showLogger, setShowLogger] = useState(false)
@@ -17,7 +17,7 @@ const App = () => {
         {showLogger ? 'Unmount Logger' : 'Mount Logger'}
       </button>
 
-      {showLogger && <LifecycleLogger />}
+      {showLogger && <LifecycleLoggerFun />}
     </div>
   )
 }
